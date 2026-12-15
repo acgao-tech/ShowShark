@@ -1,4 +1,4 @@
-# Context: ShowShark
+# ShowShark: Your media server for iPhone, iPad, Apple TV, Mac and Vision Pro
 
 **Your movies, shows, music, and photos, from your Mac to your Apple devices.**
 
